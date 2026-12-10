@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>OrderDetailsForm</class>
+ <widget class="QWidget" name="OrderDetailsForm">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>950</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>900</width>
+    <height>540</height>
+   </size>
+  </property>
+  <property name="font">
+    <font>
+     <family>Calibri</family>
+     <pointsize>12</pointsize>
+    </font>
+   </property>
+  <property name="windowTitle">
+   <string>Состав заказа</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+  <item>
+  <widget class="QFrame" name="header_frame">
+   <layout class="QHBoxLayout" name="header_layout">
+    <item>
+     <widget class="QLabel" name="logo_l">
+      <property name="minimumSize">
+       <size>
+        <width>50</width>
+        <height>50</height>
+       </size>
+      </property>
+      <property name="maximumSize">
+       <size>
+        <width>50</width>
+        <height>50</height>
+       </size>
+      </property>
+      <property name="text">
+       <string/>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QLabel" name="company_l">
+   <property name="font">
+    <font>
+     <family>Calibri</family>
+     <pointsize>16</pointsize>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="text">
+    <string>Состав заказа</string>
+   </property>
+  </widget>
+    </item>
+    <item>
+     <spacer name="header_spacer">
+   <property name="orientation">
+    <enum>Qt::Orientation::Horizontal</enum>
+   </property>
+   <property name="sizeHint" stdset="0">
+    <size>
+     <width>40</width>
+     <height>20</height>
+    </size>
+   </property>
+  </spacer>
+    </item>
+    <item>
+     <widget class="QLabel" name="user_name_l">
+      <property name="text">
+       <string/>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignmentFlag::AlignRight|Qt::AlignmentFlag::AlignVCenter</set>
+      </property>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  </item>
+  <item>
+  <widget class="QLabel" name="info_l">
+   <property name="font">
+    <font>
+     <family>Calibri</family>
+     <pointsize>14</pointsize>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="text">
+    <string>Заказ №</string>
+   </property>
+   <property name="wordWrap">
+    <bool>true</bool>
+   </property>
+  </widget>
+  </item>
+  <item>
+  <layout class="QHBoxLayout" name="date_layout">
+  <item>
+  <widget class="QLabel" name="date_title_l">
+   <property name="text">
+    <string>Дата заказа:</string>
+   </property>
+  </widget>
+  </item>
+  <item>
+  <widget class="QDateEdit" name="date_de">
+   <property name="minimumSize">
+    <size>
+     <width>140</width>
+     <height>0</height>
+    </size>
+   </property>
+   <property name="displayFormat">
+    <string>dd.MM.yyyy</string>
+   </property>
+   <property name="calendarPopup">
+    <bool>true</bool>
+   </property>
+  </widget>
+  </item>
+  <item>
+  <widget class="QLabel" name="date_hint_l">
+   <property name="font">
+    <font>
+     <family>Calibri</family>
+     <pointsize>10</pointsize>
+    </font>
+   </property>
+   <property name="text">
+    <string></string>
+   </property>
+  </widget>
+  </item>
+  <item>
+  <spacer name="date_spacer">
+   <property name="orientation">
+    <enum>Qt::Orientation::Horizontal</enum>
+   </property>
+   <property name="sizeHint" stdset="0">
+    <size>
+     <width>40</width>
+     <height>20</height>
+    </size>
+   </property>
+  </spacer>
+  </item>
+ </layout>
+  </item>
+  <item>
+  <widget class="QLabel" name="hint_l">
+   <property name="font">
+    <font>
+     <family>Calibri</family>
+     <pointsize>10</pointsize>
+    </font>
+   </property>
+   <property name="text">
+    <string></string>
+   </property>
+   <property name="wordWrap">
+    <bool>true</bool>
+   </property>
+  </widget>
+  </item>
+  <item>
+  <widget class="QTableWidget" name="items_tw">
+   <property name="editTriggers">
+    <set>QAbstractItemView::EditTrigger::NoEditTriggers</set>
+   </property>
+   <property name="selectionMode">
+    <enum>QAbstractItemView::SelectionMode::SingleSelection</enum>
+   </property>
+   <property name="selectionBehavior">
+    <enum>QAbstractItemView::SelectionBehavior::SelectRows</enum>
+   </property>
+   <column>
+    <property name="text">
+    <string>Модель (наименование, производство)</string>
+   </property>
+   </column>
+   <column>
+    <property name="text">
+    <string>Размер</string>
+   </property>
+   </column>
+   <column>
+    <property name="text">
+    <string>Количество пар</string>
+   </property>
+   </column>
+   <column>
+    <property name="text">
+    <string>Цена за единицу</string>
+   </property>
+   </column>
+   <column>
+    <property name="text">
+    <string>Сумма</string>
+   </property>
+   </column>
+  </widget>
+  </item>
+  <item>
+  <layout class="QHBoxLayout" name="total_layout">
+  <item>
+  <widget class="QPushButton" name="remove_btn">
+   <property name="text">
+    <string>Удалить позицию</string>
+   </property>
+  </widget>
+  </item>
+  <item>
+  <spacer name="total_spacer">
+   <property name="orientation">
+    <enum>Qt::Orientation::Horizontal</enum>
+   </property>
+   <property name="sizeHint" stdset="0">
+    <size>
+     <width>40</width>
+     <height>20</height>
+    </size>
+   </property>
+  </spacer>
+  </item>
+  <item>
+  <widget class="QLabel" name="total_l">
+   <property name="font">
+    <font>
+     <family>Calibri</family>
+     <pointsize>14</pointsize>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="text">
+    <string>Итоговая сумма по заказу:</string>
+   </property>
+  </widget>
+  </item>
+ </layout>
+  </item>
+  <item>
+  <layout class="QHBoxLayout" name="buttons_layout">
+  <item>
+  <widget class="QPushButton" name="back_btn">
+   <property name="text">
+    <string>Назад к списку заказов</string>
+   </property>
+  </widget>
+  </item>
+  <item>
+  <spacer name="buttons_spacer">
+   <property name="orientation">
+    <enum>Qt::Orientation::Horizontal</enum>
+   </property>
+   <property name="sizeHint" stdset="0">
+    <size>
+     <width>40</width>
+     <height>20</height>
+    </size>
+   </property>
+  </spacer>
+  </item>
+  <item>
+  <widget class="QPushButton" name="save_btn">
+   <property name="text">
+    <string>Сохранить изменения</string>
+   </property>
+  </widget>
+  </item>
+ </layout>
+  </item>
+ </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
